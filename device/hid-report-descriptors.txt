@@ -1,0 +1,144 @@
+HID report descriptors of a Ducky Secret M Retro (3233:000b, firmware V1.00.07)
+===============================================================================
+
+Read on Linux from /sys/class/hidraw/hidrawN/device/report_descriptor (the kernel's cached
+copy; the mouse wasn't opened for it). The raw bytes are the three .bin files beside this
+one. This listing is what tools/decode-report-descriptor.py prints for each.
+
+Interface 0: the mouse itself
+-----------------------------
+Boot mouse. One input report, no report ID, 8 bytes: 16 button bits, X and Y as signed
+16-bit, wheel as signed 8-bit, horizontal scroll (Consumer, AC Pan) as signed 8-bit.
+
+  05 01        Usage Page (Generic Desktop 0x0001)
+  09 02        Usage (0x02)
+  a1 01        Collection (Application)
+  09 01          Usage (0x01)
+  a1 00          Collection (Physical)
+  05 09            Usage Page (Button 0x0009)
+  19 01            Usage Minimum (0x01)
+  29 10            Usage Maximum (0x10)
+  15 00            Logical Minimum (0)
+  25 01            Logical Maximum (1)
+  75 01            Report Size (1)
+  95 10            Report Count (16)
+  81 02            Input (Data, Variable, Absolute)
+  05 01            Usage Page (Generic Desktop 0x0001)
+  09 30            Usage (0x30)
+  09 31            Usage (0x31)
+  16 01 80         Logical Minimum (-32767)
+  26 ff 7f         Logical Maximum (32767)
+  75 10            Report Size (16)
+  95 02            Report Count (2)
+  81 06            Input (Data, Variable, Relative)
+  09 38            Usage (0x38)
+  15 81            Logical Minimum (-127)
+  25 7f            Logical Maximum (127)
+  75 08            Report Size (8)
+  95 01            Report Count (1)
+  81 06            Input (Data, Variable, Relative)
+  05 0c            Usage Page (Consumer 0x000c)
+  0a 38 02         Usage (0x238)
+  95 01            Report Count (1)
+  81 06            Input (Data, Variable, Relative)
+  c0             End Collection
+  c0           End Collection
+
+Interface 1: the command interface
+----------------------------------
+Vendor usage page 0xFF00, usage 0x01. One 64-byte input report and one 64-byte output
+report, no report IDs. Every command in PROTOCOL.md goes out as the output report and every
+reply comes back as the input report.
+
+  06 00 ff     Usage Page (Vendor 0xff00)
+  09 01        Usage (0x01)
+  a1 01        Collection (Application)
+  09 02          Usage (0x02)
+  15 00          Logical Minimum (0)
+  26 ff 00       Logical Maximum (255)
+  75 08          Report Size (8)
+  95 40          Report Count (64)
+  81 02          Input (Data, Variable, Absolute)
+  09 03          Usage (0x03)
+  15 00          Logical Minimum (0)
+  26 ff 00       Logical Maximum (255)
+  75 08          Report Size (8)
+  95 40          Report Count (64)
+  91 02          Output (Data, Variable, Absolute)
+  c0           End Collection
+
+Interface 2: keys the mouse can send
+------------------------------------
+Three collections with report IDs: system control (ID 1), consumer control (ID 2) and a
+keyboard bitmap (ID 4). Nothing in this repository uses them, and the mouse sent nothing on
+this interface while it was being watched.
+
+  05 01        Usage Page (Generic Desktop 0x0001)
+  09 80        Usage (0x80)
+  a1 01        Collection (Application)
+  85 01          Report ID (0x01)
+  19 81          Usage Minimum (0x81)
+  29 83          Usage Maximum (0x83)
+  15 00          Logical Minimum (0)
+  25 01          Logical Maximum (1)
+  95 03          Report Count (3)
+  75 01          Report Size (1)
+  81 02          Input (Data, Variable, Absolute)
+  95 01          Report Count (1)
+  75 05          Report Size (5)
+  81 01          Input (Constant, Array, Absolute)
+  c0           End Collection
+  05 0c        Usage Page (Consumer 0x000c)
+  09 01        Usage (0x01)
+  a1 01        Collection (Application)
+  85 02          Report ID (0x02)
+  15 00          Logical Minimum (0)
+  25 01          Logical Maximum (1)
+  95 12          Report Count (18)
+  75 01          Report Size (1)
+  0a 83 01       Usage (0x183)
+  0a 8a 01       Usage (0x18a)
+  0a 92 01       Usage (0x192)
+  0a 94 01       Usage (0x194)
+  09 cd          Usage (0xcd)
+  09 b7          Usage (0xb7)
+  09 b6          Usage (0xb6)
+  09 b5          Usage (0xb5)
+  09 e2          Usage (0xe2)
+  09 ea          Usage (0xea)
+  09 e9          Usage (0xe9)
+  0a 21 02       Usage (0x221)
+  0a 23 02       Usage (0x223)
+  0a 24 02       Usage (0x224)
+  0a 25 02       Usage (0x225)
+  0a 26 02       Usage (0x226)
+  0a 27 02       Usage (0x227)
+  0a 2a 02       Usage (0x22a)
+  81 02          Input (Data, Variable, Absolute)
+  95 01          Report Count (1)
+  75 0e          Report Size (14)
+  81 01          Input (Constant, Array, Absolute)
+  c0           End Collection
+  05 01        Usage Page (Generic Desktop 0x0001)
+  09 06        Usage (0x06)
+  a1 01        Collection (Application)
+  85 04          Report ID (0x04)
+  05 07          Usage Page (Keyboard 0x0007)
+  95 01          Report Count (1)
+  75 08          Report Size (8)
+  81 03          Input (Constant, Variable, Absolute)
+  95 e8          Report Count (232)
+  75 01          Report Size (1)
+  15 00          Logical Minimum (0)
+  25 01          Logical Maximum (1)
+  05 07          Usage Page (Keyboard 0x0007)
+  19 00          Usage Minimum (0x00)
+  29 e7          Usage Maximum (0xe7)
+  81 00          Input (Data, Array, Absolute)
+  c0           End Collection
+
+Notes
+  - On Windows and macOS each top-level collection is its own HID device path. The command
+    interface is the one with usage page 0xFF00. On Linux each interface is one hidraw node.
+  - Interface 1 has no report IDs, so hidapi's hid_write wants a leading zero byte in front
+    of the 64 bytes. Writing to a Linux hidraw node directly wants the same.
