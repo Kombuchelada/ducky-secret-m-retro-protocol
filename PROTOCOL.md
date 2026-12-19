@@ -295,9 +295,9 @@ No other `50` sub-command was sent. [Do not send](#do-not-send) says why.
 Paint mode is how a program shows its own colors. It is what OpenRGB calls direct mode.
 
 1. `41 02` enters paint mode. Every light goes dark, the DPI indicator too.
-2. `C0 F0 00 00 01` makes each later paint command show as soon as it arrives. It was sent
-   before every paint command in the log, so what a paint command does without it is not
-   known. On the keyboards a zero here means "hold the frame until told".
+2. `C0 F0 00 00 01` makes each later paint command show as soon as it arrives. OpenRGB's
+   keyboard driver calls it a commit with auto-refresh on. It was sent before every command
+   in the log that painted a light, so what a paint command does without it is not known.
 3. Paint.
 
 ```
@@ -537,8 +537,10 @@ From Ducky's quick start guide ([Sources](#sources)), with what was watched on t
 | DPI + left button | lift-off distance | not tried |
 | DPI + 4th button | angle snapping | not tried |
 
-The mouse swallows the shortcuts: none of them sends a button report to the computer. While
-the DPI + scroll shortcut was being tried, the DPI step went up by one.
+The mouse keeps the shortcuts to itself. In the run of
+[captures/watch.log](captures/watch.log) in which DPI + scroll was tried, the computer saw
+no wheel movement at all, only clicks of button 1. In that run the DPI step went up by
+one.
 
 ## Not verified on hardware
 
