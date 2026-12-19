@@ -363,7 +363,8 @@ near the back shows on both sides. The DPI indicator on the underside is four se
         '.___ 4 ___.'
             back
 
- underside:  [10][9][8][7]   the DPI indicator. The mouse fills it from 7.
+ underside:  [10][9][8][7]   the DPI indicator, four segments in a row.
+                             At step 2 the mouse lights 7 and 8.
 ```
 
 - Positions 0 to 23 were each painted alone and all 24 were accepted. Positions 0 to 21 were
