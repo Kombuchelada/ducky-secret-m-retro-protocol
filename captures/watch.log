@@ -1,0 +1,78 @@
+10:26:24.892 ET  52 00  start    (zeros)
+10:26:24.893 ET  52 01  start    00 00 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+10:26:24.894 ET  52 10  start    (zeros)
+10:26:24.895 ET  52 18  start    00 00 ff ff
+10:26:24.896 ET  52 19  start    (zeros)
+10:26:24.897 ET  52 20  start    00 00 ff
+10:26:24.898 ET  52 21  start    00 00 ff 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03
+10:26:24.899 ET  52 22  start    00 00 c0 c0
+10:26:24.900 ET  52 28  start    00 00 01
+10:26:24.901 ET  52 40  start    00 00 01 07 03 07 0b 0f 17 1f 31 03 07 0b 0f 17 1f 31 00 00 00 00 00 00 00 00 04 0a 10
+10:26:24.902 ET  52 f0  start    00 00 04
+10:26:24.903 ET  12 01  start    00 00 04 00 02
+10:26:24.904 ET  12 02  start    00 00 01
+10:26:24.905 ET  12 22  start    00 00 04 00 80 00 07 00 00 00 71 01 00 00 ff ff ff ef 01 00 00 00 00 00 00 00 33 32 0b 00 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff a5 5a 1c
+10:26:24.906 ET  40 63  start    00 00 b0
+10:27:45.225 ET  52 28  CHANGED  byte 4: 01 -> 02   now 00 00 02
+10:28:27.282 ET  52 28  CHANGED  byte 4: 02 -> 03   now 00 00 03
+10:29:04.947 ET  52 28  CHANGED  byte 4: 03 -> 04   now 00 00 04
+10:29:32.523 ET  52 28  CHANGED  byte 4: 04 -> 00   now (zeros)
+10:29:49.241 ET  52 28  CHANGED  byte 4: 00 -> 01   now 00 00 01
+10:33:05.545 ET  52 00  start    (zeros)
+10:33:05.546 ET  52 01  start    00 00 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+10:33:05.547 ET  52 10  start    (zeros)
+10:33:05.548 ET  52 18  start    00 00 ff ff
+10:33:05.549 ET  52 19  start    (zeros)
+10:33:05.550 ET  52 20  start    00 00 ff
+10:33:05.551 ET  52 21  start    00 00 ff 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03
+10:33:05.552 ET  52 22  start    00 00 c0 c0
+10:33:05.553 ET  52 28  start    00 00 03
+10:33:05.554 ET  52 40  start    00 00 01 07 03 07 0b 0f 17 1f 31 03 07 0b 0f 17 1f 31 00 00 00 00 00 00 00 00 04 0a 10
+10:33:05.555 ET  52 f0  start    00 00 04
+10:33:05.556 ET  12 01  start    00 00 04 00 02
+10:33:05.557 ET  12 02  start    00 00 01
+10:33:05.558 ET  12 22  start    00 00 04 00 80 00 07 00 00 00 71 01 00 00 ff ff ff ef 01 00 00 00 00 00 00 00 33 32 0b 00 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff a5 5a 1c
+10:33:05.559 ET  40 63  start    00 00 b0
+10:33:54.288 ET  52 40  CHANGED  byte 4: 01 -> 02   now 00 00 02 07 03 07 0b 0f 17 1f 31 03 07 0b 0f 17 1f 31 00 00 00 00 00 00 00 00 04 0a 10
+10:34:00.108 ET  52 40  CHANGED  byte 4: 02 -> 03   now 00 00 03 07 03 07 0b 0f 17 1f 31 03 07 0b 0f 17 1f 31 00 00 00 00 00 00 00 00 04 0a 10
+10:34:04.157 ET  52 40  CHANGED  byte 4: 03 -> 04   now 00 00 04 07 03 07 0b 0f 17 1f 31 03 07 0b 0f 17 1f 31 00 00 00 00 00 00 00 00 04 0a 10
+10:34:07.422 ET  52 40  CHANGED  byte 4: 04 -> 05   now 00 00 05 07 03 07 0b 0f 17 1f 31 03 07 0b 0f 17 1f 31 00 00 00 00 00 00 00 00 04 0a 10
+10:34:11.757 ET  52 40  CHANGED  byte 4: 05 -> 06   now 00 00 06 07 03 07 0b 0f 17 1f 31 03 07 0b 0f 17 1f 31 00 00 00 00 00 00 00 00 04 0a 10
+10:34:14.472 ET  52 40  CHANGED  byte 4: 06 -> 00   now 00 00 00 07 03 07 0b 0f 17 1f 31 03 07 0b 0f 17 1f 31 00 00 00 00 00 00 00 00 04 0a 10
+10:34:17.442 ET  52 40  CHANGED  byte 4: 00 -> 01   now 00 00 01 07 03 07 0b 0f 17 1f 31 03 07 0b 0f 17 1f 31 00 00 00 00 00 00 00 00 04 0a 10
+10:34:21.172 ET  52 40  CHANGED  byte 4: 01 -> 02   now 00 00 02 07 03 07 0b 0f 17 1f 31 03 07 0b 0f 17 1f 31 00 00 00 00 00 00 00 00 04 0a 10
+10:34:24.932 ET  52 40  CHANGED  byte 4: 02 -> 03   now 00 00 03 07 03 07 0b 0f 17 1f 31 03 07 0b 0f 17 1f 31 00 00 00 00 00 00 00 00 04 0a 10
+10:34:27.847 ET  52 40  CHANGED  byte 4: 03 -> 04   now 00 00 04 07 03 07 0b 0f 17 1f 31 03 07 0b 0f 17 1f 31 00 00 00 00 00 00 00 00 04 0a 10
+10:37:07.404 ET  52 00  start    (zeros)
+10:37:07.405 ET  52 01  start    00 00 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+10:37:07.406 ET  52 10  start    (zeros)
+10:37:07.407 ET  52 18  start    00 00 ff ff
+10:37:07.408 ET  52 19  start    (zeros)
+10:37:07.409 ET  52 20  start    00 00 ff
+10:37:07.410 ET  52 21  start    00 00 ff 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03 00 03
+10:37:07.411 ET  52 22  start    00 00 c0 c0
+10:37:07.412 ET  52 28  start    00 00 03
+10:37:07.413 ET  52 40  start    00 00 01 07 03 07 0b 0f 17 1f 31 03 07 0b 0f 17 1f 31 00 00 00 00 00 00 00 00 04 0a 10
+10:37:07.414 ET  52 f0  start    00 00 04
+10:37:07.415 ET  12 01  start    00 00 04 00 02
+10:37:07.416 ET  12 02  start    00 00 01
+10:37:07.417 ET  12 22  start    00 00 04 00 80 00 07 00 00 00 71 01 00 00 ff ff ff ef 01 00 00 00 00 00 00 00 33 32 0b 00 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff a5 5a 1c
+10:37:07.418 ET  40 00  start    00 00 01
+10:37:07.419 ET  40 20  start    00 00 04 14 ff 00 00 00 3c 00 02
+10:37:07.420 ET  40 60  start    (zeros)
+10:37:07.421 ET  40 61  start    00 00 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+10:37:07.422 ET  40 62  start    (zeros)
+10:37:07.423 ET  40 63  start    00 00 b0
+10:37:11.764 ET  mouse  buttons held [1] wheel +0
+10:37:11.825 ET  mouse  buttons held [none] wheel +0
+10:37:13.055 ET  mouse  buttons held [1] wheel +0
+10:37:13.117 ET  mouse  buttons held [none] wheel +0
+10:37:14.319 ET  mouse  buttons held [1] wheel +0
+10:37:14.359 ET  mouse  buttons held [none] wheel +0
+10:37:14.450 ET  mouse  buttons held [1] wheel +0
+10:37:14.510 ET  mouse  buttons held [none] wheel +0
+10:39:07.076 ET  mouse  buttons held [1] wheel +0
+10:39:07.167 ET  mouse  buttons held [none] wheel +0
+10:39:50.168 ET  52 40  CHANGED  byte 4: 01 -> 02   now 00 00 02 07 03 07 0b 0f 17 1f 31 03 07 0b 0f 17 1f 31 00 00 00 00 00 00 00 00 04 0a 10
+10:39:52.565 ET  mouse  buttons held [1] wheel +0
+10:39:52.646 ET  mouse  buttons held [none] wheel +0

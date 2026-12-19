@@ -1,0 +1,9 @@
+10:19:13.057 ET  listening on interface 0 (/dev/hidraw1)
+10:19:13.108 ET  listening on interface 1 (/dev/hidraw2)
+10:19:13.108 ET  listening on interface 2 (/dev/hidraw3)
+10:20:08.704 ET  interface 0: buttons held [1] wheel +0  raw 01 00 00 00 00 00 00 00
+10:20:08.788 ET  interface 0: buttons held [none] wheel +0  raw 00 00 00 00 00 00 00 00
+10:20:26.212 ET  interface 0: buttons held [1] wheel +0  raw 01 00 00 00 00 00 00 00
+10:20:26.280 ET  interface 0: buttons held [none] wheel +0  raw 00 00 00 00 00 00 00 00
+10:20:26.616 ET  interface 0: buttons held [1] wheel +0  raw 01 00 00 00 00 00 00 00
+10:20:26.684 ET  interface 0: buttons held [none] wheel +0  raw 00 00 00 00 00 00 00 00
