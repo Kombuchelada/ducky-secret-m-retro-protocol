@@ -65,13 +65,15 @@ Plainly, because it matters to some projects:
 
 - This repository was written with an AI coding assistant (Claude), directed by its owner.
   So were the scripts in [tools/](tools/) and
-  [Retroglow](https://github.com/Kombuchelada/retroglow), a program for this mouse that is
-  being written on this protocol.
+  [Retroglow](https://github.com/Kombuchelada/retroglow), a program for this mouse on
+  Linux, macOS and Windows, built on this protocol.
 - The packets are not guesses. They were sent to the owner's mouse on 2026-12-19, from
   Linux, and every one is in [captures/probe.log](captures/probe.log) with the mouse's
   reply. The vectors are cut from that log by a script, and every example exchange in the
   documents is checked against it. What a packet did to the lights was judged by eye and
   with a webcam. The photographs are not here because each shows more than the mouse.
+  Retroglow has since driven the same mouse from macOS and Windows;
+  [PROTOCOL.md](PROTOCOL.md#not-verified-on-hardware) says how far that went.
 - **Nothing here is a submission to OpenRGB.** OpenRGB
   [does not accept AI-generated submissions](https://gitlab.com/CalcProgrammer1/OpenRGB/-/blob/master/CONTRIBUTING.md),
   and expects contributors to understand and vet what they submit. The documents describe a

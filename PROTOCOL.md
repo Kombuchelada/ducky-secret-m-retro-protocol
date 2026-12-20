@@ -611,8 +611,17 @@ session command.
   paint mode. Never sent.
 - **A `51 40` with a changed table.** See 1.
 - **Any other firmware version**, and any other Ducky mouse.
-- **Windows and macOS.** The log is from Linux. Retroglow's code for the other two goes
-  through hidapi and sends the same reports.
+- **macOS.** The log is from Linux. Retroglow has since driven this mouse from macOS 27 on
+  Apple silicon, through hidapi 0.15. The reads `12 20`, `52 28` and `52 40` were answered
+  with the firmware version, mode and DPI table the log has, and the owner saw mode `04`
+  (off) and mode `01` (breathe) take effect. Painting from macOS has not been watched, and
+  no packet log was kept there.
+- **Windows.** Retroglow has driven this mouse from Windows 11 in a virtual machine, the
+  mouse passed through over USB, with hidapi's own Windows backend. Its window read the
+  firmware version and the DPI table, and a webcam saw the modes off, static and breathe,
+  a painted color at two brightnesses, and the lights go dark again. A change of DPI step
+  was read back. No packet log was kept there, and no Windows PC without a virtual machine
+  was tried.
 
 ## Not found
 
@@ -651,8 +660,7 @@ Within `41`, only `00`, `01` and `02` were sent.
   <https://web.archive.org/web/20240715215235/https://www.duckychannel.com.tw/upload/2022_11_302/2022113010342698fahjn0F1.pdf>
 - **OpenRGB**, `Controllers/DuckyKeyboardController/DuckyOneSeriesController/`, at commit
   `b387c49f` (2026-12-18), for the packet shape. [OPENRGB.md](OPENRGB.md) has the details.
-- **Retroglow**, <https://github.com/Kombuchelada/retroglow>, a program for this mouse that
-  is being written on this protocol. Where this page says what Retroglow does, it means the
-  code in `engine/src/protocol.rs` and `engine/src/mouse.rs` on its `first-release` branch
-  at commit
-  [`3551741`](https://github.com/Kombuchelada/retroglow/tree/35517411866a83c39871026ebc97656cd8ec1c66/engine/src).
+- **Retroglow**, <https://github.com/Kombuchelada/retroglow>, a program for this mouse on
+  Linux, macOS and Windows, built on this protocol. Where this page says what Retroglow
+  does, it means the code in `engine/src/protocol.rs` and `engine/src/mouse.rs` at commit
+  [`be1d198`](https://github.com/Kombuchelada/retroglow/tree/be1d198b0d3119213808a6b2312437cfd0ed8094/engine/src).

@@ -18,6 +18,11 @@ OpenRGB references are to `master` at commit `b387c49f` (2026-12-18).
 - Not supported. No detector lists vendor ID `0x3233`.
 - No issue asks for it. On 2026-12-19 a search of OpenRGB's issues for "Ducky Secret" found
   nothing, and the nine issues with "Ducky" in the title are all about keyboards.
+- Two of those are open requests for keyboards under the same vendor ID, `0x3233`:
+  [#5263](https://gitlab.com/CalcProgrammer1/OpenRGB/-/issues/5263), the Ducky One 3
+  (`3233:1311`), and [#4547](https://gitlab.com/CalcProgrammer1/OpenRGB/-/issues/4547), the
+  Ducky Zero 6108 (`3233:0021`). Whether they speak this protocol is not known: nothing
+  here was tried on one.
 
 ## It's the Ducky One Series family
 
@@ -244,7 +249,18 @@ mode lasts until the session ends.
   request and throws away what does not match; it cannot stop another program changing the
   session under it. It asks again whether the mouse is in paint mode only after a paint
   command is refused.
-- **Windows and macOS.** Nothing here was run on either.
+- **macOS.** Retroglow has driven this mouse there through hidapi 0.15: reads, and the
+  modes off and breathe ([PROTOCOL.md](PROTOCOL.md#not-verified-on-hardware)). What it
+  did, for what it is worth to a controller: `hid_write` of 65 bytes with a zero in front,
+  and the interface opened without exclusive access (`hid_darwin_set_open_exclusive(0)`).
+  hidapi lists the command interface there with usage page `0xFF00` and usage `0x01`. That
+  page by itself does not pick out the mouse: a MacBook's own keyboard and trackpad have
+  it too. OpenRGB's detector macros match the vendor and product ID as well, so this only
+  matters to code that does its own search.
+- **Windows.** Retroglow has driven this mouse from Windows 11 in a virtual machine, with
+  hidapi's own Windows backend: reads, three of the modes, painting, and a DPI step
+  ([PROTOCOL.md](PROTOCOL.md#not-verified-on-hardware)). It writes and reads the same way
+  as on macOS.
 
 ## Checking your work
 
