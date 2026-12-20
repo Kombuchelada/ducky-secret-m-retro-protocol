@@ -57,7 +57,7 @@ OpenRGB's layout and style: detector, driver and `RGBController`.
   work (15 lights fit) and Retroglow sends the same report. It is the first thing to check
   on a real mouse.
 - **Windows and macOS.** The sample was built and run on Linux only. Retroglow has sent
-  the same reports to the mouse from macOS through hidapi
+  the same reports to the mouse from macOS and from Windows through hidapi
   ([OPENRGB.md](../OPENRGB.md#things-to-settle-while-writing-it)).
 - **The `RGBController` half** has no test beyond compiling: which flags each mode has, what
   the interface then shows, how profiles save it.

@@ -616,8 +616,12 @@ session command.
   with the firmware version, mode and DPI table the log has, and the owner saw mode `04`
   (off) and mode `01` (breathe) take effect. Painting from macOS has not been watched, and
   no packet log was kept there.
-- **Windows.** Never run with a mouse attached. Retroglow's Windows code goes through hidapi
-  and sends the same reports.
+- **Windows.** Retroglow has driven this mouse from Windows 11 in a virtual machine, the
+  mouse passed through over USB, with hidapi's own Windows backend. Its window read the
+  firmware version and the DPI table, and a webcam saw the modes off, static and breathe,
+  a painted color at two brightnesses, and the lights go dark again. A change of DPI step
+  was read back. No packet log was kept there, and no Windows PC without a virtual machine
+  was tried.
 
 ## Not found
 

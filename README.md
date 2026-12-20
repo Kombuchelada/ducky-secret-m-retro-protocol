@@ -72,7 +72,7 @@ Plainly, because it matters to some projects:
   reply. The vectors are cut from that log by a script, and every example exchange in the
   documents is checked against it. What a packet did to the lights was judged by eye and
   with a webcam. The photographs are not here because each shows more than the mouse.
-  Retroglow has since driven the same mouse from macOS;
+  Retroglow has since driven the same mouse from macOS and Windows;
   [PROTOCOL.md](PROTOCOL.md#not-verified-on-hardware) says how far that went.
 - **Nothing here is a submission to OpenRGB.** OpenRGB
   [does not accept AI-generated submissions](https://gitlab.com/CalcProgrammer1/OpenRGB/-/blob/master/CONTRIBUTING.md),

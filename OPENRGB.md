@@ -257,7 +257,10 @@ mode lasts until the session ends.
   page by itself does not pick out the mouse: a MacBook's own keyboard and trackpad have
   it too. OpenRGB's detector macros match the vendor and product ID as well, so this only
   matters to code that does its own search.
-- **Windows.** Nothing here was run on Windows with a mouse attached.
+- **Windows.** Retroglow has driven this mouse from Windows 11 in a virtual machine, with
+  hidapi's own Windows backend: reads, three of the modes, painting, and a DPI step
+  ([PROTOCOL.md](PROTOCOL.md#not-verified-on-hardware)). It writes and reads the same way
+  as on macOS.
 
 ## Checking your work
 
