@@ -74,7 +74,9 @@ Plainly, because it matters to some projects:
   with a webcam. The photographs are not here because each shows more than the mouse.
   Retroglow has since driven the same mouse from macOS and Windows;
   [PROTOCOL.md](PROTOCOL.md#not-verified-on-hardware) says how far that went.
-- **Nothing here is a submission to OpenRGB.** OpenRGB
+- **Nothing here is a submission to OpenRGB.** The mouse has been requested there, in
+  [issue #6206](https://gitlab.com/CalcProgrammer1/OpenRGB/-/issues/6206), which points to
+  this repository. OpenRGB
   [does not accept AI-generated submissions](https://gitlab.com/CalcProgrammer1/OpenRGB/-/blob/master/CONTRIBUTING.md),
   and expects contributors to understand and vet what they submit. The documents describe a
   device. [openrgb-sample/](openrgb-sample/) is a sample controller, AI-written like the

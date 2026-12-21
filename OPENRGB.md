@@ -16,9 +16,12 @@ OpenRGB references are to `master` at commit `b387c49f` (2026-12-18).
 ## Where it stands in OpenRGB
 
 - Not supported. No detector lists vendor ID `0x3233`.
-- No issue asks for it. On 2026-12-19 a search of OpenRGB's issues for "Ducky Secret" found
-  nothing, and the nine issues with "Ducky" in the title are all about keyboards.
-- Two of those are open requests for keyboards under the same vendor ID, `0x3233`:
+- It has been asked for:
+  [#6206](https://gitlab.com/CalcProgrammer1/OpenRGB/-/issues/6206), opened by this
+  repository's owner on 2026-12-20, points here. It is the place to say you are working on
+  a controller, or to ask the owner to try something on the mouse.
+- The other issues with "Ducky" in the title, nine on 2026-12-19, are all about keyboards.
+  Two of those are open requests for keyboards under the same vendor ID, `0x3233`:
   [#5263](https://gitlab.com/CalcProgrammer1/OpenRGB/-/issues/5263), the Ducky One 3
   (`3233:1311`), and [#4547](https://gitlab.com/CalcProgrammer1/OpenRGB/-/issues/4547), the
   Ducky Zero 6108 (`3233:0021`). Whether they speak this protocol is not known: nothing
